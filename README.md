@@ -1,0 +1,107 @@
+# Jikeyan Open Research Ecosystem
+
+**Open, no-auth clinical research tools, datasets and shift calendars for people and AI agents.**
+
+11 public repositories · 4 live sites · 129,536 indexable pages in 8 languages.
+
+**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 11 个公开仓库 · 4 个线上站点 · 129,536 条 8 语种可索引页面。
+
+---
+
+## What this is / 这是什么
+
+This is a small, deliberately bounded open-source ecosystem for clinical research and shift-work planning. Every repository is free to use without an account, every dataset is public metadata or synthetic demonstration data, and every tool states what it does not do.
+
+这是一个边界清晰的小型开源生态，服务于临床科研与倒班规划。所有仓库免账号使用，所有数据集只含公开元数据或合成示例数据，所有工具都写明自己**不做什么**。
+
+Start with the MCP server if you want an agent to call the tools; start with a dataset repository if you want files to reuse; start with a live site if you want a browser tool.
+
+想让 Agent 直接调用工具，从 MCP Server 开始；想复用文件，从数据集仓库开始；想直接用浏览器，从线上站点开始。
+
+---
+
+## AI Agents & MCP
+
+| Repository | Version | What it provides | Install / entry |
+| --- | --- | --- | --- |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.2.0` | 12 no-auth MCP tools and 8 CC-BY-4.0 datasets: statistics selection, sample size, SCI phrasebank, reporting checklists, DOI/PMID lookup, lawful OA search, submission timelines and 1–31 day shift cycles | `npx -y github:871922384/jikeyan-research-mcp` |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.0.0` | 5 cross-platform agent skills for biomedical writing and analysis; works in any runtime that reads `SKILL.md` | `npx skills add 871922384/jikeyan-agent-skills` |
+
+---
+
+## Open Biomedical Data & Research Tools
+
+| Repository | Version | What it provides | Install / entry |
+| --- | --- | --- | --- |
+| [`open-biomedical-oa-journals`](https://github.com/871922384/open-biomedical-oa-journals) | `v1.0.0` | 7,500 DOAJ + OpenAlex biomedical open-access journals across 41 subjects; 1,582 explicitly no-APC, 3,505 with APC, 2,413 undisclosed; Python and R examples, standard library only | `git clone https://github.com/871922384/open-biomedical-oa-journals.git` |
+| [`clinical-research-figure-templates`](https://github.com/871922384/clinical-research-figure-templates) | `v1.0.0` | 12 publication-grade medical figure types: zero-dependency Python SVG CLI, 12 R `ggplot2` scripts and 12 Python `matplotlib` scripts, all rendered from synthetic demonstration data | `git clone https://github.com/871922384/clinical-research-figure-templates.git && pip install -e .` |
+| [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 classic clinical sample-size and power formulas; zero-dependency Python package, CLI and R reference, with attrition and design-effect adjustment | `git clone https://github.com/871922384/medical-sample-size-calculator.git && python3 -m pip install -e .` |
+| [`clinical-biostatistics-and-reporting-checklists`](https://github.com/871922384/clinical-biostatistics-and-reporting-checklists) | `v1.0.0` | 6 reporting standards with 204 bilingual Markdown checklist items, 49 statistical rules, 120 glossary terms, 128 SCI sentence patterns and 8 protocol blueprints | `git clone https://github.com/871922384/clinical-biostatistics-and-reporting-checklists.git` |
+| [`pubmed-doi-open-access-cli`](https://github.com/871922384/pubmed-doi-open-access-cli) | `v1.0.0` | Zero-dependency DOI / PMID / PMCID cross-lookup, BibTeX and RIS export, and lawful OA search across Crossref, Europe PMC, OpenAlex and DOAJ | `pip install "git+https://github.com/871922384/pubmed-doi-open-access-cli"` |
+
+---
+
+## Global Shift Work & `.ics` Calendars
+
+| Repository | Version | What it provides | Install / entry |
+| --- | --- | --- | --- |
+| [`global-shift-calendars-2027-ics`](https://github.com/871922384/global-shift-calendars-2027-ics) | `v1.0.0` | 273 standard RFC 5545 `.ics` calendars for 2027: 12 countries × 21 shift patterns plus 21 generic calendars, 24 career guides and a zero-dependency Python CLI | `git clone https://github.com/871922384/global-shift-calendars-2027-ics.git` |
+
+---
+
+## Curated Awesome Indexes
+
+| Repository | What it covers |
+| --- | --- |
+| [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | Annotated directory of free clinical research tools, the 7,500-journal OA library, the 968-page 8-language glossary, 400 biostatistics guides, reporting checklists and the MCP surface |
+| [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | Global shift `.csv` / `.ics` templates, the 2027 holiday-overlap calendar matrix, country indexes, 24 career guides and agent/MCP access |
+| [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | Downloadable clinical research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
+
+---
+
+## Live sites / 线上站点
+
+Four public entry points, 129,536 indexable URLs across 8 languages (EN / 中文 / 日本語 / Español / Deutsch / 한국어 / Français / Português). No account is required.
+
+四个公开入口，8 语种共 129,536 条可索引 URL，全部免账号访问。
+
+| Site | Language | Focus |
+| --- | --- | --- |
+| [global.jikeyan.cn/en/](https://global.jikeyan.cn/en/) | English | Clinical research tools, OA journal directory, biostatistics guides, glossary, checklists and phrasebank |
+| [jikeyan.cn/](https://jikeyan.cn/) | 中文 | 临床科研工具、OA 期刊库、生物统计指南、术语库、核对单与句型库 |
+| [jipaiban.junshian.cn/](https://jipaiban.junshian.cn/) | 中文 | 倒班周期工具、排班模板、2027 节假日重叠日历与职业指南 |
+| [jipaiban.junshian.cn/en/calendars-2027/](https://jipaiban.junshian.cn/en/calendars-2027/) | English | 2027 shift calendars by country, pattern and month, with printable grids and `.ics` downloads |
+
+### Machine-readable endpoints / 机器可读接口
+
+No key, no login, no rate-limit key. These endpoints are intended for agents, crawlers and reproducible scripts.
+
+| Surface | URL |
+| --- | --- |
+| Agent manifest | [`jikeyan.cn/.well-known/agent.json`](https://jikeyan.cn/.well-known/agent.json) |
+| MCP descriptor | [`jikeyan.cn/.well-known/mcp.json`](https://jikeyan.cn/.well-known/mcp.json) |
+| LLM full-text corpus | [`jikeyan.cn/llms-full.txt`](https://jikeyan.cn/llms-full.txt) |
+| Catalog JSON | [`/api/catalog/checklists.json`](https://jikeyan.cn/api/catalog/checklists.json) · [`/biostatistics.json`](https://jikeyan.cn/api/catalog/biostatistics.json) · [`/phrasebank.json`](https://jikeyan.cn/api/catalog/phrasebank.json) · [`/oa-journals.json`](https://jikeyan.cn/api/catalog/oa-journals.json) |
+| Shift template catalog | [`jipaiban.junshian.cn/catalog/shift-templates.json`](https://jipaiban.junshian.cn/catalog/shift-templates.json) |
+
+---
+
+## Compliance boundaries / 合规边界
+
+These boundaries are part of the product, not a footnote.
+
+- **Public metadata or synthetic data only.** Datasets contain open bibliographic metadata or synthetic demonstration records. No real patient records, no protected health information (PHI), no medical diagnosis or treatment advice.
+- **No commercial citation metrics.** No impact factor, JCR quartile, CiteScore, partition snapshot or journal ranking is published or implied.
+- **No paywall bypass.** Open-access discovery uses lawful sources only and never circumvents publisher access controls.
+- **No payroll or staffing automation.** Shift calendars support personal and team schedule planning; they do not calculate wages, overtime or allowances, and they are not departmental auto-rostering systems.
+- **No institutional endorsement.** Nothing here claims hospital, journal or society backing.
+
+以上边界属于产品定义的一部分：仅含公开元数据或合成示例数据；不发布商业影响因子、分区或期刊排名；不绕过付费墙；不做算薪或科室自动排班；不宣称任何机构背书。
+
+---
+
+## License
+
+Code is MIT unless a repository states otherwise. Datasets are CC-BY-4.0 unless a repository states otherwise. Each repository carries its own `LICENSE`, `CITATION.cff` and scope statement.
+
+代码默认 MIT，数据集默认 CC-BY-4.0；以各仓库的 `LICENSE`、`CITATION.cff` 与范围说明为准。
