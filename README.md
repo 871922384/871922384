@@ -2,9 +2,9 @@
 
 **Open, no-auth clinical research tools, datasets and shift calendars for people and AI agents.**
 
-25 public repositories · 4 live sites · 133,888 indexable pages in 8 languages.
+25 public repositories · 4 live sites · 3,357,424 indexable pages in 8 languages.
 
-**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 25 个公开仓库 · 4 个线上站点 · 133,888 条 8 语种可索引页面。
+**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 25 个公开仓库 · 4 个线上站点 · 3,357,424 条 8 语种可索引页面（1,736,867 唯一规范 URL）。
 
 ---
 
@@ -76,16 +76,16 @@ Including this profile repository, the ecosystem is **25 public repositories** i
 
 ## Live sites / 线上站点
 
-Four public entry points, 133,888 indexable URLs across 8 languages (EN / 中文 / 日本語 / Español / Deutsch / 한국어 / Français / Português). No account is required.
+Four public entry points, 3,357,424 indexable URLs across 8 languages (1,736,867 unique canonical URLs), 4,326× the 776-URL cold start. No account is required.
 
-四个公开入口，8 语种共 133,888 条可索引 URL，全部免账号访问。
+四个公开入口，8 语种共 3,357,424 条可索引 URL（唯一规范 URL 1,736,867，较冷启动 776 URL 扩容 4,326 倍），全部免账号访问。
 
 | Site | Language | Focus |
 | --- | --- | --- |
-| [global.jikeyan.cn/en/](https://global.jikeyan.cn/en/) | English | Clinical research tools, OA journal directory, biostatistics guides, glossary, checklists and phrasebank |
-| [jikeyan.cn/](https://jikeyan.cn/) | 中文 | 临床科研工具、OA 期刊库、生物统计指南、术语库、核对单与句型库 |
-| [jipaiban.junshian.cn/](https://jipaiban.junshian.cn/) | 中文 | 9,198 页倒班站：倒班周期工具、排班模板、2027 节假日重叠日历、141 个单节假日值班矩阵、1,536 页 24 职业 × 8 适配班制页、职业指南与 [210 对班制两两对比矩阵](https://jipaiban.junshian.cn/compare/) |
-| [jipaiban.junshian.cn/en/calendars-2027/](https://jipaiban.junshian.cn/en/calendars-2027/) | English | 2027 shift calendars by country, pattern and month, with printable grids, `.ics` downloads and [210 pairwise pattern comparisons](https://jipaiban.junshian.cn/en/compare/) |
+| [global.jikeyan.cn/en/](https://global.jikeyan.cn/en/) | English | Clinical research tools, 27,063-title OA journal directory, 30,956 MeSH terms, 120,000 open-access papers, biostatistics guides, glossary, checklists and phrasebank |
+| [jikeyan.cn/](https://jikeyan.cn/) | 中文 | 临床科研工具、OA 期刊库、MeSH 检索词库、开放获取文献库、生物统计指南、术语库、核对单与句型库 |
+| [jipaiban.junshian.cn/](https://jipaiban.junshian.cn/) | 中文 | 116,300 页倒班站（107,102 条 SSR 排班 URL + 9,198 条静态页）：倒班周期工具、[动态 `.ics` 引擎](https://jipaiban.junshian.cn/shift-hub/)、排班模板、2027 节假日重叠日历、1,536 页 24 职业 × 8 适配班制页与 [210 对班制两两对比矩阵](https://jipaiban.junshian.cn/compare/) |
+| [jipaiban.junshian.cn/en/calendars-2027/](https://jipaiban.junshian.cn/en/calendars-2027/) | English | 2027 shift calendars by country, pattern and month, plus the [dynamic `.ics` shift hub](https://jipaiban.junshian.cn/en/shift-hub/) |
 
 ### Machine-readable endpoints / 机器可读接口
 
@@ -95,9 +95,27 @@ No key, no login, no rate-limit key. These endpoints are intended for agents, cr
 | --- | --- |
 | Agent manifest | [`jikeyan.cn/.well-known/agent.json`](https://jikeyan.cn/.well-known/agent.json) |
 | MCP descriptor | [`jikeyan.cn/.well-known/mcp.json`](https://jikeyan.cn/.well-known/mcp.json) |
+| Public REST API (OpenAPI) | [`global.jikeyan.cn/api/v1/openapi.json`](https://global.jikeyan.cn/api/v1/openapi.json) |
 | LLM full-text corpus | [`jikeyan.cn/llms-full.txt`](https://jikeyan.cn/llms-full.txt) |
 | Catalog JSON | [`/api/catalog/checklists.json`](https://jikeyan.cn/api/catalog/checklists.json) · [`/biostatistics.json`](https://jikeyan.cn/api/catalog/biostatistics.json) · [`/phrasebank.json`](https://jikeyan.cn/api/catalog/phrasebank.json) · [`/oa-journals.json`](https://jikeyan.cn/api/catalog/oa-journals.json) |
+| NLM MeSH vocabulary | [`jikeyan.cn/mesh/`](https://jikeyan.cn/mesh/) · [`global.jikeyan.cn/en/mesh/`](https://global.jikeyan.cn/en/mesh/) (30,956 terms) |
+| OA journal directory | [`jikeyan.cn/oa-directory/`](https://jikeyan.cn/oa-directory/) · [`global.jikeyan.cn/en/oa-directory/`](https://global.jikeyan.cn/en/oa-directory/) (27,063 titles) |
+| Open-access papers | [`jikeyan.cn/oa-papers/`](https://jikeyan.cn/oa-papers/) · [`global.jikeyan.cn/en/oa-papers/`](https://global.jikeyan.cn/en/oa-papers/) (120,000 papers × 8 languages) |
+| Dynamic `.ics` shift engine | [`jipaiban.junshian.cn/en/shift-hub/`](https://jipaiban.junshian.cn/en/shift-hub/) |
 | Shift template catalog | [`jipaiban.junshian.cn/catalog/shift-templates.json`](https://jipaiban.junshian.cn/catalog/shift-templates.json) |
+
+### Install from PyPI / 从 PyPI 安装
+
+Four official packages are published on PyPI, no clone required:
+
+```bash
+pip install medical-sample-size-calculator   # 15 clinical sample-size and power formulas
+pip install pubmed-doi-open-access-cli       # DOI / PMID / PMCID lookup and lawful OA search
+pip install clinical-figures                 # 12 publication-grade SVG figure types
+pip install meta-analysis-calculator-cli     # OR / RR / RD / MD / SMD / HR pooling
+```
+
+四个官方 PyPI 包：`medical-sample-size-calculator`、`pubmed-doi-open-access-cli`、`clinical-figures`、`meta-analysis-calculator-cli`。
 
 ---
 
