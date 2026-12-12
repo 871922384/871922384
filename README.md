@@ -2,9 +2,9 @@
 
 **Open, no-auth clinical research tools, datasets and shift calendars for people and AI agents.**
 
-11 public repositories · 4 live sites · 129,536 indexable pages in 8 languages.
+14 public repositories · 4 live sites · 129,536 indexable pages in 8 languages.
 
-**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 11 个公开仓库 · 4 个线上站点 · 129,536 条 8 语种可索引页面。
+**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 14 个公开仓库 · 4 个线上站点 · 129,536 条 8 语种可索引页面。
 
 ---
 
@@ -24,8 +24,8 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 
 | Repository | Version | What it provides | Install / entry |
 | --- | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.2.0` | 12 no-auth MCP tools and 8 CC-BY-4.0 datasets: statistics selection, sample size, SCI phrasebank, reporting checklists, DOI/PMID lookup, lawful OA search, submission timelines and 1–31 day shift cycles | `npx -y github:871922384/jikeyan-research-mcp` |
-| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.0.0` | 5 cross-platform agent skills for biomedical writing and analysis; works in any runtime that reads `SKILL.md` | `npx skills add 871922384/jikeyan-agent-skills` |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.3.0` | 15 no-auth MCP tools and 8 CC-BY-4.0 datasets: statistics selection, sample size, meta-analysis, diagnostic accuracy with DCA, Kaplan-Meier / log-rank / RMST survival, SCI phrasebank, reporting checklists, DOI/PMID lookup, lawful OA search, submission timelines and 1–31 day shift cycles; 85/85 tests | `npx -y github:871922384/jikeyan-research-mcp` |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.1.0` | 8 cross-platform agent skills for biomedical writing, biostatistics, meta-analysis, diagnostic accuracy and survival analysis; works in any runtime that reads `SKILL.md` | `npx skills add 871922384/jikeyan-agent-skills` |
 
 ---
 
@@ -38,6 +38,9 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`medical-sample-size-calculator`](https://github.com/871922384/medical-sample-size-calculator) | `v1.0.0` | 15 classic clinical sample-size and power formulas; zero-dependency Python package, CLI and R reference, with attrition and design-effect adjustment | `git clone https://github.com/871922384/medical-sample-size-calculator.git && python3 -m pip install -e .` |
 | [`clinical-biostatistics-and-reporting-checklists`](https://github.com/871922384/clinical-biostatistics-and-reporting-checklists) | `v1.0.0` | 6 reporting standards with 204 bilingual Markdown checklist items, 49 statistical rules, 120 glossary terms, 128 SCI sentence patterns and 8 protocol blueprints | `git clone https://github.com/871922384/clinical-biostatistics-and-reporting-checklists.git` |
 | [`pubmed-doi-open-access-cli`](https://github.com/871922384/pubmed-doi-open-access-cli) | `v1.0.0` | Zero-dependency DOI / PMID / PMCID cross-lookup, BibTeX and RIS export, and lawful OA search across Crossref, Europe PMC, OpenAlex and DOAJ | `pip install "git+https://github.com/871922384/pubmed-doi-open-access-cli"` |
+| [`meta-analysis-calculator-cli`](https://github.com/871922384/meta-analysis-calculator-cli) | `v1.0.0` | Zero-dependency `meta-calc` for OR/RR/RD/MD/Hedges' g/HR, fixed-effect / Mantel-Haenszel / DerSimonian-Laird pooling, Q/I²/τ², Egger and forest/funnel SVG; aligned with R `metafor` to 10 decimal places | `pip install "git+https://github.com/871922384/meta-analysis-calculator-cli"` |
+| [`diagnostic-test-accuracy-cli`](https://github.com/871922384/diagnostic-test-accuracy-cli) | `v1.0.0` | Zero-dependency `dta-calc` for 2×2 accuracy with Clopper-Pearson/Wilson CIs, DeLong 1988 paired ROC, Vickers DCA and Brier calibration; aligned with R `pROC` to 12 decimal places | `pip install "git+https://github.com/871922384/diagnostic-test-accuracy-cli"` |
+| [`survival-analysis-km-logrank-cli`](https://github.com/871922384/survival-analysis-km-logrank-cli) | `v1.0.0` | Zero-dependency `surv-calc` for Kaplan-Meier with Greenwood log-log CIs, the log-rank family, Cox proportional hazards with Harrell's C-index, and RMST/ΔRMST; aligned with R `survival` | `pip install "git+https://github.com/871922384/survival-analysis-km-logrank-cli"` |
 
 ---
 
@@ -56,6 +59,8 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`awesome-free-clinical-research-tools`](https://github.com/871922384/awesome-free-clinical-research-tools) | Annotated directory of free clinical research tools, the 7,500-journal OA library, the 968-page 8-language glossary, 400 biostatistics guides, reporting checklists and the MCP surface |
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | Global shift `.csv` / `.ics` templates, the 2027 holiday-overlap calendar matrix, country indexes, 24 career guides and agent/MCP access |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | Downloadable clinical research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
+
+Including this profile repository, the ecosystem is **15 public repositories** in total. / 连同本 Profile 总控仓，生态共 **15 个公开仓库**。
 
 ---
 
