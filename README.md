@@ -2,9 +2,9 @@
 
 **Open, no-auth clinical research tools, datasets and shift calendars for people and AI agents.**
 
-14 public repositories · 4 live sites · 129,536 indexable pages in 8 languages.
+17 public repositories · 4 live sites · 131,224 indexable pages in 8 languages.
 
-**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 14 个公开仓库 · 4 个线上站点 · 129,536 条 8 语种可索引页面。
+**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 17 个公开仓库 · 4 个线上站点 · 131,224 条 8 语种可索引页面。
 
 ---
 
@@ -24,8 +24,8 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 
 | Repository | Version | What it provides | Install / entry |
 | --- | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.3.0` | 15 no-auth MCP tools and 8 CC-BY-4.0 datasets: statistics selection, sample size, meta-analysis, diagnostic accuracy with DCA, Kaplan-Meier / log-rank / RMST survival, SCI phrasebank, reporting checklists, DOI/PMID lookup, lawful OA search, submission timelines and 1–31 day shift cycles; 85/85 tests | `npx -y github:871922384/jikeyan-research-mcp` |
-| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.1.0` | 8 cross-platform agent skills for biomedical writing, biostatistics, meta-analysis, diagnostic accuracy and survival analysis; works in any runtime that reads `SKILL.md` | `npx skills add 871922384/jikeyan-agent-skills` |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.4.0` | 17 no-auth MCP tools and 8 CC-BY-4.0 datasets: statistics selection, sample size, meta-analysis, diagnostic accuracy with DCA, Kaplan-Meier / log-rank / RMST survival, clinical Table 1 baselines, propensity-score balance, SCI phrasebank, reporting checklists, DOI/PMID lookup, lawful OA search, submission timelines and 1–31 day shift cycles; 99/99 tests (`b9e28a7`) | `npx -y github:871922384/jikeyan-research-mcp` |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.2.0` | 10 cross-platform agent skills for biomedical writing, biostatistics, meta-analysis, diagnostic accuracy, survival analysis, Table 1 and propensity-score balance; works in any runtime that reads `SKILL.md`; 34/34 tests (`0a93eb7`) | `npx skills add 871922384/jikeyan-agent-skills` |
 
 ---
 
@@ -41,6 +41,8 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`meta-analysis-calculator-cli`](https://github.com/871922384/meta-analysis-calculator-cli) | `v1.0.0` | Zero-dependency `meta-calc` for OR/RR/RD/MD/Hedges' g/HR, fixed-effect / Mantel-Haenszel / DerSimonian-Laird pooling, Q/I²/τ², Egger and forest/funnel SVG; aligned with R `metafor` to 10 decimal places | `pip install "git+https://github.com/871922384/meta-analysis-calculator-cli"` |
 | [`diagnostic-test-accuracy-cli`](https://github.com/871922384/diagnostic-test-accuracy-cli) | `v1.0.0` | Zero-dependency `dta-calc` for 2×2 accuracy with Clopper-Pearson/Wilson CIs, DeLong 1988 paired ROC, Vickers DCA and Brier calibration; aligned with R `pROC` to 12 decimal places | `pip install "git+https://github.com/871922384/diagnostic-test-accuracy-cli"` |
 | [`survival-analysis-km-logrank-cli`](https://github.com/871922384/survival-analysis-km-logrank-cli) | `v1.0.0` | Zero-dependency `surv-calc` for Kaplan-Meier with Greenwood log-log CIs, the log-rank family, Cox proportional hazards with Harrell's C-index, and RMST/ΔRMST; aligned with R `survival` | `pip install "git+https://github.com/871922384/survival-analysis-km-logrank-cli"` |
+| [`propensity-score-matching-cli`](https://github.com/871922384/propensity-score-matching-cli) | `v1.0.0` | Zero-dependency `psm-calc` for propensity-score matching and IPTW, balance diagnostics (SMD, variance ratios, Love plots and PS mirror plots) and matched-outcome estimates; R `glm` alignment to 1e-14 / 1e-15; 32/32 tests (`2ecf0ef`) | `pip install "git+https://github.com/871922384/propensity-score-matching-cli"` |
+| [`clinical-table1-baseline-cli`](https://github.com/871922384/clinical-table1-baseline-cli) | `v1.0.0` | Zero-dependency `table1-calc` for clinical Table 1 baselines: continuous and categorical summaries, SMD, missingness and six publication-grade exports; 58-item reconciliation against R 4.6.1; 51/51 tests (`2d19526`) | `pip install "git+https://github.com/871922384/clinical-table1-baseline-cli"` |
 
 ---
 
@@ -60,22 +62,22 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | Global shift `.csv` / `.ics` templates, the 2027 holiday-overlap calendar matrix, country indexes, 24 career guides and agent/MCP access |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | Downloadable clinical research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
 
-Including this profile repository, the ecosystem is **15 public repositories** in total. / 连同本 Profile 总控仓，生态共 **15 个公开仓库**。
+Including this profile repository, the ecosystem is **17 public repositories** in total. / 连同本 Profile 总控仓，生态共 **17 个公开仓库**。
 
 ---
 
 ## Live sites / 线上站点
 
-Four public entry points, 129,536 indexable URLs across 8 languages (EN / 中文 / 日本語 / Español / Deutsch / 한국어 / Français / Português). No account is required.
+Four public entry points, 131,224 indexable URLs across 8 languages (EN / 中文 / 日本語 / Español / Deutsch / 한국어 / Français / Português). No account is required.
 
-四个公开入口，8 语种共 129,536 条可索引 URL，全部免账号访问。
+四个公开入口，8 语种共 131,224 条可索引 URL，全部免账号访问。
 
 | Site | Language | Focus |
 | --- | --- | --- |
 | [global.jikeyan.cn/en/](https://global.jikeyan.cn/en/) | English | Clinical research tools, OA journal directory, biostatistics guides, glossary, checklists and phrasebank |
 | [jikeyan.cn/](https://jikeyan.cn/) | 中文 | 临床科研工具、OA 期刊库、生物统计指南、术语库、核对单与句型库 |
-| [jipaiban.junshian.cn/](https://jipaiban.junshian.cn/) | 中文 | 倒班周期工具、排班模板、2027 节假日重叠日历与职业指南 |
-| [jipaiban.junshian.cn/en/calendars-2027/](https://jipaiban.junshian.cn/en/calendars-2027/) | English | 2027 shift calendars by country, pattern and month, with printable grids and `.ics` downloads |
+| [jipaiban.junshian.cn/](https://jipaiban.junshian.cn/) | 中文 | 6,534 页倒班站：倒班周期工具、排班模板、2027 节假日重叠日历、职业指南与 210 对班制两两对比矩阵 |
+| [jipaiban.junshian.cn/en/calendars-2027/](https://jipaiban.junshian.cn/en/calendars-2027/) | English | 2027 shift calendars by country, pattern and month, with printable grids, `.ics` downloads and 210 pairwise pattern comparisons |
 
 ### Machine-readable endpoints / 机器可读接口
 
