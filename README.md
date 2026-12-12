@@ -2,9 +2,9 @@
 
 **Open, no-auth clinical research tools, datasets and shift calendars for people and AI agents.**
 
-27 public repositories · 4 live sites · 11,955,464 indexable URLs in 8 languages.
+28 public repositories · 4 live sites · 20,431,056 indexable URLs in 8 languages.
 
-**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 27 个公开仓库 · 4 个线上站点 · 11,955,464 条 8 语种可索引 URL（动态 11,821,576 + 静态 133,888）。
+**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 28 个公开仓库 · 4 个线上站点 · 20,431,056 条 8 语种可索引 URL（动态 20,297,168 + 静态 133,888）。
 
 ---
 
@@ -51,8 +51,9 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`clinical-multiple-testing-fdr-cli`](https://github.com/871922384/clinical-multiple-testing-fdr-cli) | `v1.0.0` | Zero-dependency `fdr-calc` for seven FWER/FDR methods, Storey q-values and Lan-DeMets O'Brien-Fleming / Pocock / HSD group-sequential boundaries; 59/59 tests, bit-identical to R `p.adjust` (Δ=0.0) and checked against `mvtnorm` (`afa2b5b`) | `pip install "git+https://github.com/871922384/clinical-multiple-testing-fdr-cli"` |
 | [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | Zero-dependency `cif-calc` for Aalen-Johansen cumulative incidence with Aalen influence-function SEs and log-log CIs, the Gray (1988) K-sample test, cause-specific Cox and Fine-Gray IPCW subdistribution hazards, plus a number-at-risk SVG; R `survival` / `cmprsk` parity to 3e-16–4e-16; 25/25 tests (`0c8c345`) | `pip install "git+https://github.com/871922384/clinical-competing-risks-cif-cli"` |
 | [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Zero-dependency Rücker (2012) graph-theoretical network meta-analysis: multi-arm pseudoinverse down-weighting, common-effect and generalised DerSimonian-Laird random effects, `Q_total = Q_within + Q_between`, all-pairs league table, P-score ranking and back-calculation node-splitting; R `netmeta 3.9.0` parity to 2.1e-17–8.9e-16; 50/50 tests (`bebb5f0`) | `pip install "git+https://github.com/871922384/clinical-network-meta-analysis-cli"` |
-| [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.1.0` | Zero-dependency Python and Node/TypeScript SDK plus CLI for the public REST API: 10 `/api/v1/*` endpoints, eight-language MeSH × design links for all 8 designs, local mock HTTP tests; 67 Python + 25 Node tests | `pip install jikeyan-open-api-sdk` · `npm install jikeyan-open-api-sdk` |
-| [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.0.0` | Zero-dependency `clinical-protocol` CLI that scaffolds complete protocols for 8 study designs in Chinese or English and Markdown/JSON/LaTeX, with CONSORT/SPIRIT/PRISMA/STROBE/STARD/TRIPOD checklist maps, analytic sample-size estimates and copy-ready PubMed / Europe PMC queries; 58/58 tests | `pip install clinical-study-protocol-generator-cli` |
+| [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.2.0` | Zero-dependency Python and Node/TypeScript SDK plus CLI for the public REST API: 10 `/api/v1/*` endpoints, eight-language MeSH × design links for all 10 designs, OA journal checklist/submission-kit links and shift comparison links; 78 Python + 29 Node tests | `pip install jikeyan-open-api-sdk` · `npm install jikeyan-open-api-sdk` |
+| [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.1.0` | Zero-dependency `clinical-protocol` CLI that scaffolds complete protocols for all 10 study designs in Chinese or English and Markdown/JSON/LaTeX, with CONSORT/SPIRIT/PRISMA/STROBE/STARD/TRIPOD/CARE checklist maps, analytic sample-size estimates and copy-ready PubMed / Europe PMC queries; 60/60 tests | `pip install clinical-study-protocol-generator-cli` |
+| [`pubmed-mesh-clinical-queries-cli`](https://github.com/871922384/pubmed-mesh-clinical-queries-cli) | `v1.0.0` | Zero-dependency `pubmed-query` CLI that builds balanced PubMed / Europe PMC / OpenAlex searches for all 10 designs, with broad/narrow presets, PICO composition, static query validation and a PRISMA-S record; 102/102 tests | `pip install pubmed-mesh-clinical-queries-cli` |
 
 ---
 
@@ -72,21 +73,21 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | Global shift `.csv` / `.ics` templates, the 2027 holiday-overlap calendar matrix, country indexes, 24 career guides and agent/MCP access |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | Downloadable clinical research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
 
-Including this profile repository, the ecosystem is **27 public repositories** in total. / 连同本 Profile 总控仓，生态共 **27 个公开仓库**。
+Including this profile repository, the ecosystem is **28 public repositories** in total. / 连同本 Profile 总控仓，生态共 **28 个公开仓库**。
 
 ---
 
 ## Live sites / 线上站点
 
-Four public entry points, 11,955,464 indexable URLs across 8 languages (dynamic 11,821,576 + static 133,888), 15,406× the 776-URL cold start. No account is required.
+Four public entry points, 20,431,056 indexable URLs across 8 languages (dynamic 20,297,168 + static 133,888), 26,328× the 776-URL cold start. No account is required.
 
-四个公开入口，8 语种共 11,955,464 条可索引 URL（动态 11,821,576 + 静态 133,888，较冷启动 776 URL 扩容 15,406 倍），全部免账号访问。
+四个公开入口，8 语种共 20,431,056 条可索引 URL（动态 20,297,168 + 静态 133,888，较冷启动 776 URL 扩容 26,328 倍），全部免账号访问。
 
 | Site | Language | Focus |
 | --- | --- | --- |
-| [global.jikeyan.cn/en/](https://global.jikeyan.cn/en/) | English | Clinical research tools, 27,063-title OA journal directory, 15,000 MeSH terms, 500,000 open-access papers, biostatistics guides, glossary, checklists and phrasebank |
+| [global.jikeyan.cn/en/](https://global.jikeyan.cn/en/) | English | Clinical research tools, 27,063-title OA journal directory with 27,063 × 2 checklists and submission kits, 30,956 MeSH terms × 10 designs, 750,000 open-access papers, biostatistics guides, glossary, checklists and phrasebank |
 | [jikeyan.cn/](https://jikeyan.cn/) | 中文 | 临床科研工具、OA 期刊库、MeSH 检索词库、开放获取文献库、生物统计指南、术语库、核对单与句型库 |
-| [jipaiban.junshian.cn/](https://jipaiban.junshian.cn/) | 中文 | 116,300 页倒班站（107,102 条 SSR 排班 URL + 9,198 条静态页）：倒班周期工具、[动态 `.ics` 引擎](https://jipaiban.junshian.cn/shift-hub/)、排班模板、2027 节假日重叠日历、1,536 页 24 职业 × 8 适配班制页与 [210 对班制两两对比矩阵](https://jipaiban.junshian.cn/compare/) |
+| [jipaiban.junshian.cn/](https://jipaiban.junshian.cn/) | 中文 | 618,956 页倒班站（609,758 条 SSR 排班 URL + 9,198 条静态页）：倒班周期工具、[动态 `.ics` 引擎](https://jipaiban.junshian.cn/shift-hub/)、排班模板、2027 节假日重叠日历、1,536 页 24 职业 × 8 适配班制页与 [210 对班制两两对比矩阵](https://jipaiban.junshian.cn/compare/) |
 | [jipaiban.junshian.cn/en/calendars-2027/](https://jipaiban.junshian.cn/en/calendars-2027/) | English | 2027 shift calendars by country, pattern and month, plus the [dynamic `.ics` shift hub](https://jipaiban.junshian.cn/en/shift-hub/) |
 
 ### Machine-readable endpoints / 机器可读接口
@@ -100,9 +101,9 @@ No key, no login, no rate-limit key. These endpoints are intended for agents, cr
 | Public REST API (OpenAPI) | [`global.jikeyan.cn/api/v1/openapi.json`](https://global.jikeyan.cn/api/v1/openapi.json) |
 | LLM full-text corpus | [`jikeyan.cn/llms-full.txt`](https://jikeyan.cn/llms-full.txt) |
 | Catalog JSON | [`/api/catalog/checklists.json`](https://jikeyan.cn/api/catalog/checklists.json) · [`/biostatistics.json`](https://jikeyan.cn/api/catalog/biostatistics.json) · [`/phrasebank.json`](https://jikeyan.cn/api/catalog/phrasebank.json) · [`/oa-journals.json`](https://jikeyan.cn/api/catalog/oa-journals.json) |
-| NLM MeSH vocabulary | [`jikeyan.cn/mesh/`](https://jikeyan.cn/mesh/) · [`global.jikeyan.cn/en/mesh/`](https://global.jikeyan.cn/en/mesh/) (15,000 terms) |
-| OA journal directory | [`jikeyan.cn/oa-directory/`](https://jikeyan.cn/oa-directory/) · [`global.jikeyan.cn/en/oa-directory/`](https://global.jikeyan.cn/en/oa-directory/) (27,063 titles) |
-| Open-access papers | [`jikeyan.cn/oa-papers/`](https://jikeyan.cn/oa-papers/) · [`global.jikeyan.cn/en/oa-papers/`](https://global.jikeyan.cn/en/oa-papers/) (500,000 papers × 8 languages) |
+| NLM MeSH vocabulary | [`jikeyan.cn/mesh/`](https://jikeyan.cn/mesh/) · [`global.jikeyan.cn/en/mesh/`](https://global.jikeyan.cn/en/mesh/) (30,956 terms) |
+| OA journal directory | [`jikeyan.cn/oa-directory/`](https://jikeyan.cn/oa-directory/) · [`global.jikeyan.cn/en/oa-directory/`](https://global.jikeyan.cn/en/oa-directory/) (27,063 titles; 27,063 × 2 kits) |
+| Open-access papers | [`jikeyan.cn/oa-papers/`](https://jikeyan.cn/oa-papers/) · [`global.jikeyan.cn/en/oa-papers/`](https://global.jikeyan.cn/en/oa-papers/) (750,000 papers × 8 languages) |
 | Dynamic `.ics` shift engine | [`jipaiban.junshian.cn/en/shift-hub/`](https://jipaiban.junshian.cn/en/shift-hub/) |
 | Shift template catalog | [`jipaiban.junshian.cn/catalog/shift-templates.json`](https://jipaiban.junshian.cn/catalog/shift-templates.json) |
 
