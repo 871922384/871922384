@@ -2,9 +2,9 @@
 
 **Open, no-auth clinical research tools, datasets and shift calendars for people and AI agents.**
 
-32 public repositories · 4 live sites · 20,431,056 indexable URLs in 8 languages.
+33 public repositories · 4 live sites · 20,431,056 indexable URLs in 8 languages.
 
-**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 32 个公开仓库 · 4 个线上站点 · 20,431,056 条 8 语种可索引 URL（动态 20,297,168 + 静态 133,888）。
+**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 33 个公开仓库 · 4 个线上站点 · 20,431,056 条 8 语种可索引 URL（动态 20,297,168 + 静态 133,888）。
 
 ---
 
@@ -52,6 +52,7 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | Zero-dependency `cif-calc` for Aalen-Johansen cumulative incidence with Aalen influence-function SEs and log-log CIs, the Gray (1988) K-sample test, cause-specific Cox and Fine-Gray IPCW subdistribution hazards, plus a number-at-risk SVG; R `survival` / `cmprsk` parity to 3e-16–4e-16; 25/25 tests (`0c8c345`) | `pip install "git+https://github.com/871922384/clinical-competing-risks-cif-cli"` |
 | [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Zero-dependency Rücker (2012) graph-theoretical network meta-analysis: multi-arm pseudoinverse down-weighting, common-effect and generalised DerSimonian-Laird random effects, `Q_total = Q_within + Q_between`, all-pairs league table, P-score ranking and back-calculation node-splitting; R `netmeta 3.9.0` parity to 2.1e-17–8.9e-16; 50/50 tests (`bebb5f0`) | `pip install "git+https://github.com/871922384/clinical-network-meta-analysis-cli"` |
 | [`clinical-epidemiology-calculators-cli`](https://github.com/871922384/clinical-epidemiology-calculators-cli) | `v1.0.0` | Zero-dependency `clinical-epi` for six core epidemiology engines: stratified Mantel-Haenszel OR/RR with Robins-Breslow-Greenland intervals, CMH and Breslow-Day; direct ASR with Fay-Feuer and indirect SMR with Byar / exact Poisson; person-time incidence with mid-P and exact intervals; Levin / Miettinen PAF; paired McNemar; Wallinga-Lipsitch R0; JSON, Markdown and R output; R 4.6.1 parity to 9.9e-14; 136/136 tests (`b27f2fc`) | `pip install clinical-epidemiology-calculators-cli` |
+| [`clinical-pharmacokinetics-nca-cli`](https://github.com/871922384/clinical-pharmacokinetics-nca-cli) | `v1.0.0` | Zero-dependency `clinical-pk` for non-compartmental analysis with linear and linear-up/log-down trapezoids, average bioequivalence TOST 90% confidence intervals with 80.00–125.00 and narrow-therapeutic limits, one-compartment IV bolus and oral Bateman models with exact steady-state superposition, and a dual-panel linear + semi-log SVG figure; R 4.6.1 parity to 1.1e-13; 189/189 tests (`249a224`) | `pip install clinical-pharmacokinetics-nca-cli` |
 | [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.2.0` | Zero-dependency Python and Node/TypeScript SDK plus CLI for the public REST API: 10 `/api/v1/*` endpoints, eight-language MeSH × design links for all 10 designs, OA journal checklist/submission-kit links and shift comparison links; 78 Python + 29 Node tests | `pip install jikeyan-open-api-sdk` · `npm install jikeyan-open-api-sdk` |
 | [`clinical-biostatistics-r-templates`](https://github.com/871922384/clinical-biostatistics-r-templates) | `v1.0.0` | 16 independent R 4.x clinical-biostatistics scripts with synthetic datasets, a base-R verification suite and Quarto/Markdown templates; covers sample size, Table 1/2, survival, competing risks, ROC/DCA, meta-analysis, network meta-analysis, propensity scores, agreement, Rubin's rules, multiple testing, GRADE/NNT, randomization audit, a public-API client and PRISMA 2020; 71/71 tests (`84fa029`) | `git clone https://github.com/871922384/clinical-biostatistics-r-templates.git` |
 | [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.1.0` | Zero-dependency `clinical-protocol` CLI that scaffolds complete protocols for all 10 study designs in Chinese or English and Markdown/JSON/LaTeX, with CONSORT/SPIRIT/PRISMA/STROBE/STARD/TRIPOD/CARE checklist maps, analytic sample-size estimates and copy-ready PubMed / Europe PMC queries; 60/60 tests | `pip install clinical-study-protocol-generator-cli` |
@@ -77,7 +78,7 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | Global shift `.csv` / `.ics` templates, the 2027 holiday-overlap calendar matrix, country indexes, 24 career guides and agent/MCP access |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | Downloadable clinical research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
 
-Including this profile repository, the ecosystem is **32 public repositories** in total. / 连同本 Profile 总控仓，生态共 **32 个公开仓库**。
+Including this profile repository, the ecosystem is **33 public repositories** in total. / 连同本 Profile 总控仓，生态共 **33 个公开仓库**。
 
 ---
 
