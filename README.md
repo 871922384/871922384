@@ -2,9 +2,9 @@
 
 **Open, no-auth clinical research tools, datasets and shift calendars for people and AI agents.**
 
-23 public repositories · 4 live sites · 133,888 indexable pages in 8 languages.
+25 public repositories · 4 live sites · 133,888 indexable pages in 8 languages.
 
-**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 23 个公开仓库 · 4 个线上站点 · 133,888 条 8 语种可索引页面。
+**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 25 个公开仓库 · 4 个线上站点 · 133,888 条 8 语种可索引页面。
 
 ---
 
@@ -24,8 +24,8 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 
 | Repository | Version | What it provides | Install / entry |
 | --- | --- | --- | --- |
-| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.6.0` | 23 no-auth MCP tools and 8 CC-BY-4.0 datasets: statistics selection, sample size, meta-analysis, diagnostic accuracy with DCA, Kaplan-Meier / log-rank / RMST survival, clinical Table 1 baselines, Table 2 regression, RCT randomization, agreement and reliability, propensity-score balance, GRADE certainty and Summary of Findings, Rubin's Rules missing-data pooling, multiple-testing and group-sequential boundaries, SCI phrasebank, reporting checklists, DOI/PMID lookup, lawful OA search, submission timelines and 1–31 day shift cycles; 133/133 tests (`c733643`) | `npx -y github:871922384/jikeyan-research-mcp` |
-| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.4.0` | 15 cross-platform agent skills for biomedical writing, biostatistics, meta-analysis, diagnostic accuracy, survival analysis, Table 1, Table 2 regression, RCT randomization and agreement/reliability, propensity-score balance, GRADE, Rubin's Rules and multiple testing; works in any runtime that reads `SKILL.md`; 34/34 tests, 66 HTTP-200 endpoints (`61e5ac9`) | `npx skills add 871922384/jikeyan-agent-skills` |
+| [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.7.0` | 25 no-auth MCP tools and 8 CC-BY-4.0 datasets: statistics selection, sample size, meta-analysis, diagnostic accuracy with DCA, Kaplan-Meier / log-rank / RMST survival, competing-risks CIF and Gray test, network meta-analysis with P-scores and node-splitting, clinical Table 1 baselines, Table 2 regression, RCT randomization, agreement and reliability, propensity-score balance, GRADE certainty and Summary of Findings, Rubin's Rules missing-data pooling, multiple-testing and group-sequential boundaries, SCI phrasebank, reporting checklists, DOI/PMID lookup, lawful OA search, submission timelines and 1–31 day shift cycles; 151/151 tests (`a40c6c6`) | `npx -y github:871922384/jikeyan-research-mcp` |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.5.0` | 17 cross-platform agent skills for biomedical writing, biostatistics, meta-analysis, network meta-analysis, diagnostic accuracy, survival analysis, competing risks, Table 1, Table 2 regression, RCT randomization and agreement/reliability, propensity-score balance, GRADE, Rubin's Rules and multiple testing; works in any runtime that reads `SKILL.md`; 34/34 tests, 66 HTTP-200 endpoints (`87ee1b6`) | `npx skills add 871922384/jikeyan-agent-skills` |
 
 ---
 
@@ -49,6 +49,8 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`clinical-evidence-grading-grade-cli`](https://github.com/871922384/clinical-evidence-grading-grade-cli) | `v1.0.0` | Zero-dependency `grade-sof` for GRADE certainty and Summary of Findings: pooled OR / RR / HR → absolute risk per 1,000, Altman NNT, Optimal Information Size, five downgrade plus three upgrade domains, numbered footnotes and Markdown / LaTeX / HTML / CSV / JSON / SVG export; 34/34 tests, R 4.6.1 bit-identical Δ=0.0 (`65304d6`) | `pip install "git+https://github.com/871922384/clinical-evidence-grading-grade-cli"` |
 | [`missing-data-rubins-rules-cli`](https://github.com/871922384/missing-data-rubins-rules-cli) | `v1.0.0` | Zero-dependency missing-data audit and Rubin's Rules pooling with Barnard–Rubin degrees of freedom, FMI and tipping-point sensitivity heatmaps; 40/40 tests, R 4.6.1 absolute difference 0 / maximum relative difference 6.2e-14 (`fa628ae`) | `pip install "git+https://github.com/871922384/missing-data-rubins-rules-cli"` |
 | [`clinical-multiple-testing-fdr-cli`](https://github.com/871922384/clinical-multiple-testing-fdr-cli) | `v1.0.0` | Zero-dependency `fdr-calc` for seven FWER/FDR methods, Storey q-values and Lan-DeMets O'Brien-Fleming / Pocock / HSD group-sequential boundaries; 59/59 tests, bit-identical to R `p.adjust` (Δ=0.0) and checked against `mvtnorm` (`afa2b5b`) | `pip install "git+https://github.com/871922384/clinical-multiple-testing-fdr-cli"` |
+| [`clinical-competing-risks-cif-cli`](https://github.com/871922384/clinical-competing-risks-cif-cli) | `v1.0.0` | Zero-dependency `cif-calc` for Aalen-Johansen cumulative incidence with Aalen influence-function SEs and log-log CIs, the Gray (1988) K-sample test, cause-specific Cox and Fine-Gray IPCW subdistribution hazards, plus a number-at-risk SVG; R `survival` / `cmprsk` parity to 3e-16–4e-16; 25/25 tests (`0c8c345`) | `pip install "git+https://github.com/871922384/clinical-competing-risks-cif-cli"` |
+| [`clinical-network-meta-analysis-cli`](https://github.com/871922384/clinical-network-meta-analysis-cli) | `v1.0.0` | Zero-dependency Rücker (2012) graph-theoretical network meta-analysis: multi-arm pseudoinverse down-weighting, common-effect and generalised DerSimonian-Laird random effects, `Q_total = Q_within + Q_between`, all-pairs league table, P-score ranking and back-calculation node-splitting; R `netmeta 3.9.0` parity to 2.1e-17–8.9e-16; 50/50 tests (`bebb5f0`) | `pip install "git+https://github.com/871922384/clinical-network-meta-analysis-cli"` |
 
 ---
 
@@ -68,7 +70,7 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | Global shift `.csv` / `.ics` templates, the 2027 holiday-overlap calendar matrix, country indexes, 24 career guides and agent/MCP access |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | Downloadable clinical research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
 
-Including this profile repository, the ecosystem is **23 public repositories** in total. / 连同本 Profile 总控仓，生态共 **23 个公开仓库**。
+Including this profile repository, the ecosystem is **25 public repositories** in total. / 连同本 Profile 总控仓，生态共 **25 个公开仓库**。
 
 ---
 
