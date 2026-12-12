@@ -76,8 +76,8 @@ Four public entry points, 131,224 indexable URLs across 8 languages (EN / 中文
 | --- | --- | --- |
 | [global.jikeyan.cn/en/](https://global.jikeyan.cn/en/) | English | Clinical research tools, OA journal directory, biostatistics guides, glossary, checklists and phrasebank |
 | [jikeyan.cn/](https://jikeyan.cn/) | 中文 | 临床科研工具、OA 期刊库、生物统计指南、术语库、核对单与句型库 |
-| [jipaiban.junshian.cn/](https://jipaiban.junshian.cn/) | 中文 | 6,534 页倒班站：倒班周期工具、排班模板、2027 节假日重叠日历、职业指南与 210 对班制两两对比矩阵 |
-| [jipaiban.junshian.cn/en/calendars-2027/](https://jipaiban.junshian.cn/en/calendars-2027/) | English | 2027 shift calendars by country, pattern and month, with printable grids, `.ics` downloads and 210 pairwise pattern comparisons |
+| [jipaiban.junshian.cn/](https://jipaiban.junshian.cn/) | 中文 | 6,534 页倒班站：倒班周期工具、排班模板、2027 节假日重叠日历、职业指南与 [210 对班制两两对比矩阵](https://jipaiban.junshian.cn/compare/) |
+| [jipaiban.junshian.cn/en/calendars-2027/](https://jipaiban.junshian.cn/en/calendars-2027/) | English | 2027 shift calendars by country, pattern and month, with printable grids, `.ics` downloads and [210 pairwise pattern comparisons](https://jipaiban.junshian.cn/en/compare/) |
 
 ### Machine-readable endpoints / 机器可读接口
 
