@@ -2,9 +2,9 @@
 
 **Open, no-auth clinical research tools, datasets and shift calendars for people and AI agents.**
 
-30 public repositories · 4 live sites · 20,431,056 indexable URLs in 8 languages.
+31 public repositories · 4 live sites · 20,431,056 indexable URLs in 8 languages.
 
-**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 30 个公开仓库 · 4 个线上站点 · 20,431,056 条 8 语种可索引 URL（动态 20,297,168 + 静态 133,888）。
+**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 31 个公开仓库 · 4 个线上站点 · 20,431,056 条 8 语种可索引 URL（动态 20,297,168 + 静态 133,888）。
 
 ---
 
@@ -25,7 +25,7 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | Repository | Version | What it provides | Install / entry |
 | --- | --- | --- | --- |
 | [`jikeyan-research-mcp`](https://github.com/871922384/jikeyan-research-mcp) | `v1.8.0` | 27 no-auth MCP tools and 8 CC-BY-4.0 datasets: statistics selection, sample size, meta-analysis, diagnostic accuracy with DCA, Kaplan-Meier / log-rank / RMST survival, competing-risks CIF and Gray test, network meta-analysis with P-scores and node-splitting, clinical Table 1 baselines, Table 2 regression, RCT randomization, agreement and reliability, propensity-score balance, GRADE certainty and Summary of Findings, Rubin's Rules missing-data pooling, multiple-testing and group-sequential boundaries, a balanced PubMed / Europe PMC query builder with PRISMA-S records, a PRISMA 2020 flow generator with four conservation identities, SCI phrasebank, reporting checklists, DOI/PMID lookup, lawful OA search, submission timelines and 1–31 day shift cycles; 168/168 tests (`b2f24a0`) | `npx -y github:871922384/jikeyan-research-mcp` |
-| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.5.0` | 17 cross-platform agent skills for biomedical writing, biostatistics, meta-analysis, network meta-analysis, diagnostic accuracy, survival analysis, competing risks, Table 1, Table 2 regression, RCT randomization and agreement/reliability, propensity-score balance, GRADE, Rubin's Rules and multiple testing; works in any runtime that reads `SKILL.md`; 34/34 tests, 66 HTTP-200 endpoints (`87ee1b6`) | `npx skills add 871922384/jikeyan-agent-skills` |
+| [`jikeyan-agent-skills`](https://github.com/871922384/jikeyan-agent-skills) | `v1.6.0` | 20 cross-platform agent skills for biomedical writing, biostatistics, meta-analysis, network meta-analysis, diagnostic accuracy, survival analysis, competing risks, Table 1, Table 2 regression, RCT randomization and agreement/reliability, propensity-score balance, GRADE, Rubin's Rules, multiple testing, PubMed / Europe PMC clinical queries with PRISMA-S, PRISMA 2020 flow and RoB 2, and the zero-auth open research REST API; works in any runtime that reads `SKILL.md`; 34/34 tests, 75 HTTP-200 endpoints (`02e0014`) | `npx skills add 871922384/jikeyan-agent-skills` |
 
 ---
 
@@ -56,6 +56,7 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.1.0` | Zero-dependency `clinical-protocol` CLI that scaffolds complete protocols for all 10 study designs in Chinese or English and Markdown/JSON/LaTeX, with CONSORT/SPIRIT/PRISMA/STROBE/STARD/TRIPOD/CARE checklist maps, analytic sample-size estimates and copy-ready PubMed / Europe PMC queries; 60/60 tests | `pip install clinical-study-protocol-generator-cli` |
 | [`pubmed-mesh-clinical-queries-cli`](https://github.com/871922384/pubmed-mesh-clinical-queries-cli) | `v1.0.0` | Zero-dependency `pubmed-query` CLI that builds balanced PubMed / Europe PMC / OpenAlex searches for all 10 designs, with broad/narrow presets, PICO composition, static query validation and a PRISMA-S record; 103/103 tests | `pip install pubmed-mesh-clinical-queries-cli` |
 | [`medical-systematic-review-prisma-cli`](https://github.com/871922384/medical-systematic-review-prisma-cli) | `v1.0.0` | Zero-dependency `prisma-review` CLI for PRISMA 2020: publication-grade SVG flow diagram with four conservation identities, RIS / BibTeX / CSV three-level de-duplication with screening counts, Cochrane RoB 2 traffic-light and weighted summary SVG plots, and a 27-item bilingual checklist; 141/141 tests (`faf178c`) | `pip install medical-systematic-review-prisma-cli` |
+| [`clinical-research-latex-templates`](https://github.com/871922384/clinical-research-latex-templates) | `v1.0.0` | Eight journal-neutral LaTeX templates for RCT/CONSORT, observational/STROBE, systematic review/PRISMA 2020, diagnostic/STARD, prediction/TRIPOD, case report/CARE, protocol/SPIRIT, and cover letter plus point-by-point response; all eight compile with `pdflatex`; synthetic data only; 43/43 tests (`fc7457d`) | `git clone https://github.com/871922384/clinical-research-latex-templates.git` |
 
 ---
 
@@ -75,7 +76,7 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | Global shift `.csv` / `.ics` templates, the 2027 holiday-overlap calendar matrix, country indexes, 24 career guides and agent/MCP access |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | Downloadable clinical research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
 
-Including this profile repository, the ecosystem is **30 public repositories** in total. / 连同本 Profile 总控仓，生态共 **30 个公开仓库**。
+Including this profile repository, the ecosystem is **31 public repositories** in total. / 连同本 Profile 总控仓，生态共 **31 个公开仓库**。
 
 ---
 
