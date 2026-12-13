@@ -2,9 +2,9 @@
 
 **Open, no-auth clinical research tools, datasets and shift calendars for people and AI agents.**
 
-37 public repositories · 4 live sites · 24,697,728 indexable URLs in 8 languages.
+38 public repositories · 4 live sites · 24,697,728 indexable URLs in 8 languages.
 
-**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 37 个公开仓库 · 4 个线上站点 · 24,697,728 条 8 语种可索引 URL（动态 24,563,840 + 静态 133,888），其中开放获取文献库 **1,000,000 篇**。
+**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 38 个公开仓库 · 4 个线上站点 · 24,697,728 条 8 语种可索引 URL（动态 24,563,840 + 静态 133,888），其中开放获取文献库 **1,000,000 篇**。
 
 ---
 
@@ -57,6 +57,7 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`clinical-longitudinal-lmm-cli`](https://github.com/871922384/clinical-longitudinal-lmm-cli) | `v1.0.0` | Zero-dependency `clinical-lmm` for longitudinal repeated measures, cluster-randomised trials and random-intercept linear mixed models: REML/ML fits, ICC and design effect, repeated-measures ANOVA with GG/HF epsilon, cluster-trial power and a publication SVG trajectory plot; R 4.6.1 (`nlme`, `car`) parity with largest relative difference 3.1e-7; 295/295 tests (`b362453`) | `pip install "git+https://github.com/871922384/clinical-longitudinal-lmm-cli"` |
 | [`clinical-dose-response-curves-cli`](https://github.com/871922384/clinical-dose-response-curves-cli) | `v1.0.0` | Zero-dependency `clinical-dr` for preclinical dose-response fitting: 4PL/5PL Hill curves with EC/IC and t intervals, quantal probit/logit ED50 with Fieller intervals, Michaelis-Menten kinetics, and Bliss/HSA/Loewe synergy with semi-log and heatmap SVG; R 4.6.1 (`nls` 7.3e-7, `glm` 7.5e-11, synergy 1.8e-14); 251/251 tests (`a53d386`) | `pip install "git+https://github.com/871922384/clinical-dose-response-curves-cli"` |
 | [`clinical-parametric-survival-aft-cli`](https://github.com/871922384/clinical-parametric-survival-aft-cli) | `v1.0.0` | Zero-dependency `clinical-aft` for parametric survival and HTA extrapolation: Weibull, exponential, log-normal, log-logistic and Gompertz exact MLE, AFT regression, AIC/AICc/BIC model selection, landmark survival and RMST with delta-method intervals, deterministic cross-platform SVG; R 4.6.1 `survival::survreg` coefficients to 3.2e-8 and logLik to 5.1e-13; 409/409 tests (`4683fa9`) | `pip install "git+https://github.com/871922384/clinical-parametric-survival-aft-cli"` |
+| [`clinical-quasi-experimental-its-did-cli`](https://github.com/871922384/clinical-quasi-experimental-its-did-cli) | `v1.0.0` | Zero-dependency `clinical-its-did` for clinical quasi-experimental evaluation: segmented interrupted time series with Durbin-Watson and Ljung-Box diagnostics, Newey-West HAC, AR(1) GLS by profile likelihood, controlled ITS, two-way fixed-effects difference-in-differences with CR1 unit-clustered SEs, an event study with a joint pre-trend F-test, deterministic cross-platform SVG plots and `--r-code`; R 4.6.1 parity to 7.2e-14; 312/312 tests (`9220dea`) | `pip install "git+https://github.com/871922384/clinical-quasi-experimental-its-did-cli"` |
 | [`jikeyan-open-api-sdk`](https://github.com/871922384/jikeyan-open-api-sdk) | `v1.2.0` | Zero-dependency Python and Node/TypeScript SDK plus CLI for the public REST API: 10 `/api/v1/*` endpoints, eight-language MeSH × design links for all 10 designs, OA journal checklist/submission-kit links and shift comparison links; 78 Python + 29 Node tests | `pip install "git+https://github.com/871922384/jikeyan-open-api-sdk"` |
 | [`clinical-biostatistics-r-templates`](https://github.com/871922384/clinical-biostatistics-r-templates) | `v1.0.0` | 16 independent R 4.x clinical-biostatistics scripts with synthetic datasets, a base-R verification suite and Quarto/Markdown templates; covers sample size, Table 1/2, survival, competing risks, ROC/DCA, meta-analysis, network meta-analysis, propensity scores, agreement, Rubin's rules, multiple testing, GRADE/NNT, randomization audit, a public-API client and PRISMA 2020; 71/71 tests (`84fa029`) | `git clone https://github.com/871922384/clinical-biostatistics-r-templates.git` |
 | [`clinical-study-protocol-generator-cli`](https://github.com/871922384/clinical-study-protocol-generator-cli) | `v1.1.0` | Zero-dependency `clinical-protocol` CLI that scaffolds complete protocols for all 10 study designs in Chinese or English and Markdown/JSON/LaTeX, with CONSORT/SPIRIT/PRISMA/STROBE/STARD/TRIPOD/CARE checklist maps, analytic sample-size estimates and copy-ready PubMed / Europe PMC queries; 60/60 tests | `pip install "git+https://github.com/871922384/clinical-study-protocol-generator-cli"` |
@@ -82,7 +83,7 @@ Start with the MCP server if you want an agent to call the tools; start with a d
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | Global shift `.csv` / `.ics` templates, the 2027 holiday-overlap calendar matrix, country indexes, 24 career guides and agent/MCP access |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | Downloadable clinical research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
 
-Including this profile repository, the ecosystem is **37 public repositories** in total. / 连同本 Profile 总控仓，生态共 **37 个公开仓库**。
+Including this profile repository, the ecosystem is **38 public repositories** in total. / 连同本 Profile 总控仓，生态共 **38 个公开仓库**。
 
 ---
 
