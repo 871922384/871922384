@@ -2,9 +2,9 @@
 
 **Open, no-auth clinical research tools, datasets and shift calendars for people and AI agents.**
 
-52 public repositories · 4 live sites · 24,697,728 indexable URLs in 8 languages.
+51 public repositories · 4 live sites · 24,697,728 indexable URLs in 8 languages.
 
-**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 52 个公开仓库 · 4 个线上站点 · 24,697,728 条 8 语种可索引 URL（动态 24,563,840 + 静态 133,888），其中开放获取文献库 **1,000,000 篇**。
+**面向人与 AI Agent 的开放、免鉴权临床科研工具、数据集与倒班日历。** 51 个公开仓库 · 4 个线上站点 · 24,697,728 条 8 语种可索引 URL（动态 24,563,840 + 静态 133,888），其中开放获取文献库 **1,000,000 篇**。
 
 ---
 
@@ -105,7 +105,7 @@ A local-first research desk plus native plugins for the agent harnesses and IDEs
 | [`awesome-shift-work-schedules-and-ics-templates`](https://github.com/871922384/awesome-shift-work-schedules-and-ics-templates) | Global shift `.csv` / `.ics` templates, the 2027 holiday-overlap calendar matrix, country indexes, 24 career guides and agent/MCP access |
 | [`clinical-research-and-shift-templates`](https://github.com/871922384/clinical-research-and-shift-templates) | Downloadable clinical research project, submission and shift-rotation templates, cross-linked with both Awesome indexes |
 
-Including this profile repository, the ecosystem is **52 public repositories** in total. / 连同本 Profile 总控仓，生态共 **52 个公开仓库**。
+Including this profile repository, the ecosystem is **51 public repositories** in total. / 连同本 Profile 总控仓，生态共 **51 个公开仓库**。
 
 ---
 
